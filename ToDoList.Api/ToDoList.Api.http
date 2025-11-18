@@ -1,0 +1,28 @@
+GET http://localhost:5298/tasks
+
+###
+GET http://localhost:5298/tasks/2
+
+###
+POST http://localhost:5298/tasks
+Content-Type: application/json
+
+{
+    "title": "Getting to build my first WebApi",
+    "statusId": "2",
+    "createdAt": "2025-10-21T02:47:00"
+}
+
+###
+PUT http://localhost:5298/tasks/1
+Content-Type: application/json
+
+{
+    "title": "Getting to build my first WebApi",
+    "statusId": "2",
+    "createdAt": "2025-10-21T00:00:00"
+}
+
+###
+DELETE http://localhost:5298/tasks/2
+
